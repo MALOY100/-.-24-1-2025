@@ -1,1 +1,10 @@
-# -.-24-1-2025
+git init
+git clone
+git add
+git commit 
+git diff
+git branch
+git checkout
+git merge
+git pull
+git push
