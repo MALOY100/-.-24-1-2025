@@ -1,0 +1,5 @@
+C:\Users\evgen\Downloads\TaskTracker-main\obj\Debug\net8.0\TaskTracker.Tests.csproj.AssemblyReference.cache
+C:\Users\evgen\Downloads\TaskTracker-main\obj\Debug\net8.0\TaskTracker.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\evgen\Downloads\TaskTracker-main\obj\Debug\net8.0\TaskTracker.Tests.AssemblyInfoInputs.cache
+C:\Users\evgen\Downloads\TaskTracker-main\obj\Debug\net8.0\TaskTracker.Tests.AssemblyInfo.cs
+C:\Users\evgen\Downloads\TaskTracker-main\obj\Debug\net8.0\TaskTracker.Tests.csproj.CoreCompileInputs.cache

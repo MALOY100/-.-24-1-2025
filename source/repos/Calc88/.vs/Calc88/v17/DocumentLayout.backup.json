@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\calc5545\\calc88\\calc88\\upcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|solutionrelative:calc88\\upcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\calc5545\\calc88\\calc88\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|solutionrelative:calc88\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\calc5545\\calc88\\calc88\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|solutionrelative:calc88\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\calc5545\\calc88\\calc88\\icalculator\\iupcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|solutionrelative:calc88\\icalculator\\iupcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\calc5545\\calc88\\calc88\\icalculator\\icalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2027A662-60CC-4F4C-A149-593DD264CA3C}|Calc88\\Calc88.csproj|solutionrelative:calc88\\icalculator\\icalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\UpCalculator.cs",
+              "RelativeDocumentMoniker": "Calc88\\UpCalculator.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\UpCalculator.cs",
+              "RelativeToolTip": "Calc88\\UpCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T08:37:13.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\Calculator.cs",
+              "RelativeDocumentMoniker": "Calc88\\Calculator.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\Calculator.cs",
+              "RelativeToolTip": "Calc88\\Calculator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T08:37:00.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUpCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\ICalculator\\IUpCalculator.cs",
+              "RelativeDocumentMoniker": "Calc88\\ICalculator\\IUpCalculator.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\ICalculator\\IUpCalculator.cs",
+              "RelativeToolTip": "Calc88\\ICalculator\\IUpCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T08:36:10.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICalculator.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\ICalculator\\ICalculator.cs",
+              "RelativeDocumentMoniker": "Calc88\\ICalculator\\ICalculator.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\ICalculator\\ICalculator.cs",
+              "RelativeToolTip": "Calc88\\ICalculator\\ICalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T08:35:55.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\Program.cs",
+              "RelativeDocumentMoniker": "Calc88\\Program.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Calc5545\\Calc88\\Calc88\\Program.cs",
+              "RelativeToolTip": "Calc88\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T08:34:27.174Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
